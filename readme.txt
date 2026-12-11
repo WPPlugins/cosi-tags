@@ -3,9 +3,9 @@ Contributors: johnpenn
 Donate link: https://pennypacker.net
 Tags: google tag manager, gtm, tag manager, analytics, tracking
 Requires at least: 5.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -98,6 +98,9 @@ No. Tag Manager is loaded on the front end of the website only.
 
 
 == Changelog ==
+
+= 1.0.2 =
+* Tested with WordPress 7.2.
 
 = 1.0.1 =
 * Tested with WordPress 7.1.4.
